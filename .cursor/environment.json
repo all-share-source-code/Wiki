@@ -1,0 +1,11 @@
+{
+  "name": "BJStudio Wiki (Gollum)",
+  "install": "bash .cursor/install.sh",
+  "terminals": [
+    {
+      "name": "gollum",
+      "command": "gollum --port 4567 --host 0.0.0.0 /workspace"
+    }
+  ],
+  "ports": [4567]
+}
